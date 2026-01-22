@@ -18,10 +18,7 @@ public class sexo {
             System.out.println("no debes hacer servicio militar");
         }
 
-
-     
-
-       
+  
         }
     }
     
