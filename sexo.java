@@ -7,7 +7,9 @@ public class sexo {
     public static void main (String[]args) {
 
          Scanner Sc = new Scanner(System.in);
-        System.out.println("ingresa tu sexo como H O M");
+
+
+        System.out.println("ingresa tu sexo como H si eres hombre O M si eres mujer");
         char g = Sc.next().charAt(0);
         System.out.println("ingresa tu edad");
         int edad = Sc.nextInt();
@@ -15,7 +17,7 @@ public class sexo {
 
 
         // aqui definimos las condiciones que nos ayudan a saber si una persona debe hacer servicio militar o no debe
-// agregamos equals para comparar cadenas de texto
+// agregamos char
        if (g == 'h' && edad >= 18) 
         { System.out.println("debes hacer servicio "); }
 
